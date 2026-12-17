@@ -4,6 +4,9 @@ i wanted to be able to consistently check the token volume and equivalent api co
 
 An Antigravity agent skill that reads local `transcript.jsonl` logs and reports total tokens, prompt cache hit rate, per-member breakdown, and equivalent pay-as-you-go API cost for a single session, a subagent tree, or an entire `/swarm`.
 
+I'd usually run it along with /btw: 
+/btw /cost 
+
 ## Install
 
 ### Global (available in all workspaces)
